@@ -18,7 +18,15 @@ fds
 fsd
 >>>>>>> 5d9f745 (jose 3)
 
+<<<<<<< HEAD
 sdfds
 sdf
 d
 sdf
+=======
+sdfs
+fsd
+fsd
+sfd
+
+>>>>>>> 21e8090 (jose 3)
