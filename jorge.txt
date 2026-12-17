@@ -6,7 +6,15 @@ dsdfsfd
 jose
 jose
 
+<<<<<<< HEAD
 
 sdfds
 dfsfds
+=======
+sdf
+sdf
+ds
+fds
+fsd
+>>>>>>> 5d9f745 (jose 3)
 
